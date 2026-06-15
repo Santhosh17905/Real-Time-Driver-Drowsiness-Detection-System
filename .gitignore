@@ -1,0 +1,54 @@
+# Python
+
+**pycache**/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+
+venv/
+env/
+.venv/
+
+# Logs
+
+logs/*.csv
+logs/*.txt
+
+# Screenshots
+
+screenshots/*.jpg
+screenshots/*.png
+
+# OS Files
+
+.DS_Store
+Thumbs.db
+
+# IDE
+
+.vscode/
+.idea/
+
+# Jupyter
+
+.ipynb_checkpoints/
+
+# Build
+
+build/
+dist/
+*.egg-info/
+
+# Model Cache
+
+*.dat.bak
+
+# Environment Variables
+
+.env
+
+# Temporary Files
+
+*.tmp
+*.log

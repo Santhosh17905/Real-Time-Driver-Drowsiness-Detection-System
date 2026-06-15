@@ -1,0 +1,8 @@
+opencv-python==4.10.0.84
+dlib
+imutils
+numpy
+pandas
+scipy
+pygame
+pyttsx3
